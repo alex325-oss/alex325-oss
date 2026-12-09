@@ -78,9 +78,11 @@
 Engenheiro de software com IA na Sinapses AI. Projeto e desenvolvo plataformas, integrações e agentes de IA, do requisito à entrega, com segurança e LGPD desde o início do projeto.
 
 - 🧠 TypeScript full-stack (React, Next.js, NestJS, PostgreSQL) e agentes de IA
+- 🤖 Agentes de IA em produção para clientes: WhatsApp Business, Chatwoot, n8n, RAG com pgvector e memória de sessão
 - 🏗️ Plataformas web para clientes, como um sistema de orçamento com motor de cálculo validado contra orçamentos reais
-- 🎮 Criei o [Gamer Base](https://github.com/alex325-oss/Gamer-Base-Download), um clone de Discord com voz em tempo real, app desktop e versão para celular
-- 📐 Desenvolvimento orientado a especificações, testes e documentação
-- 🔐 Estudando segurança: pentest, SAST/DAST e segurança de MCP
+- 🎮 Criei o Gamer Base, um clone de Discord com voz em tempo real e app desktop
+- 📐 Desenvolvimento orientado a especificações, testes e documentação, com MCP e Claude Code no dia a dia
+- 🔐 Estudando segurança: pentest, SAST/DAST, prompt injection e segurança de MCP
+- 📍 Curitiba · remoto · aberto a PJ
 
-👉 Veja meus projetos no [portfólio interativo](https://portfolio-alex-puce.vercel.app).
+👉 Veja meus projetos em https://portfolio-alex-puce.vercel.app

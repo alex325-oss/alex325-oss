@@ -71,7 +71,7 @@
 
 ## Sobre
 
-Engenheiro de Software & IA na Sinapses AI. Projeto e desenvolvo plataformas, integrações e agentes de IA, do requisito à entrega, com segurança e LGPD desde o início do projeto.
+Engenheiro de Software & IA, ex-Sinapses AI (2026). Projeto e desenvolvo plataformas, integrações e agentes de IA, do requisito à entrega, com segurança e LGPD desde o início do projeto.
 
 - 🧠 TypeScript full-stack (React, Next.js, NestJS, PostgreSQL) e agentes de IA
 - 🤖 Agentes de IA em produção para clientes: WhatsApp Business, Chatwoot, n8n, RAG com pgvector e memória de sessão

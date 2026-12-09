@@ -55,8 +55,6 @@
 &nbsp;&nbsp;
 </a>
 &nbsp;&nbsp;
-<a href="https://wa.me/5573981589881">
-  <img src="https://raw.githubusercontent.com/alex325-oss/alex325-oss/main/assets/badge-whatsapp.svg" alt="WhatsApp" />
 </a>
 &nbsp;&nbsp;
 <a href="https://portfolio-alex-puce.vercel.app">
